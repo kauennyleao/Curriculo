@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Kauenny Leão Castro</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+        }
+        
+        header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            color: #764ba2;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        
+        header img {
+            border-radius: 50%;
+            margin: 20px 0;
+            border: 4px solid #667eea;
+        }
+        
+        address {
+            font-style: normal;
+            font-size: 0.95em;
+        }
+        
+        address p {
+            margin: 8px 0;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        nav {
+            margin-bottom: 30px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        
+        nav h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        nav a {
+            padding: 8px 12px;
+            background: #667eea;
+            color: white;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        
+        nav a:hover {
+            background: #764ba2;
+            text-decoration: none;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        section h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+        
+        section h3 {
+            color: #764ba2;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        
+        section p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+        
+        ol, ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        article {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        
+        article h3 {
+            color: #667eea;
+            margin-top: 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #667eea;
+            color: #999;
+        }
+        
+        hr {
+            border: none;
+            height: 1px;
+            background: #ddd;
+            margin: 20px 0;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Cabeçalho do currículo -->
+        <header>
+            <h1>Kauenny Leão Castro</h1>
+            <p>
+                <strong>Estudante de Ciência da Computação</strong>
+            </p>
+            <address>
+                <p>
+                    <strong>Idade:</strong> 19 anos
+                </p>
+                <p>
+                    <strong>E-mail:</strong>
+                    <a href="mailto:kauenny.leao@gmail.com">
+                        kauenny.leao@gmail.com
+                    </a>
+                </p>
+                <p>
+                    <strong>Localização:</strong> Porto Velho - Rondônia
+                </p>
+            </address>
+        </header>
+
+        <!-- Menu de navegação -->
+        <nav>
+            <h2>Navegação</h2>
+            <ul>
+                <li>
+                    <a href="#sobre">Sobre Mim</a>
+                </li>
+                <li>
+                    <a href="#formacao">Formação Acadêmica</a>
+                </li>
+                <li>
+                    <a href="#especializacao">Especialização</a>
+                </li>
+                <li>
+                    <a href="#habilidades">Habilidades</a>
+                </li>
+                <li>
+                    <a href="#objetivo">Objetivo Profissional</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Sobre mim -->
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>
+                Sou estudante de Ciência da Computação, com interesse pela área de
+                tecnologia e desenvolvimento de soluções digitais. Tenho vontade
+                de aprender, desenvolver novas habilidades e adquirir experiência
+                profissional na área de tecnologia.
+            </p>
+        </section>
+
+        <!-- Formação acadêmica -->
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+            <ol>
+                <li>
+                    <strong>Ciência da Computação</strong><br>
+                    Afya São Lucas<br>
+                    2025 - 2029<br>
+                    Em andamento
+                </li>
+                <br>
+                <li>
+                    <strong>Ensino Médio Completo</strong><br>
+                    SESI - SENAI<br>
+                    2022 - 2024
+                </li>
+            </ol>
+        </section>
+
+        <!-- Especialização -->
+        <section id="especializacao">
+            <h2>Especialização</h2>
+            <ul>
+                <li>
+                    Técnico em Redes de Computadores -
+                    Itinerário Novo Ensino Médio
+                </li>
+            </ul>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Conhecimentos básicos em HTML5</li>
+                <li>Conhecimentos básicos em redes de computadores</li>
+                <li>Raciocínio lógico</li>
+                <li>Facilidade para aprender novas tecnologias</li>
+                <li>Organização e responsabilidade</li>
+                <li>Trabalho em equipe</li>
+                <li>Interesse por desenvolvimento de software</li>
+            </ul>
+        </section>
+
+        <!-- Objetivo profissional -->
+        <section id="objetivo">
+            <h2>Objetivo Profissional</h2>
+            <p>
+                Busco minha primeira oportunidade profissional na área de
+                tecnologia, com o objetivo de colocar em prática meus
+                conhecimentos, adquirir experiência e continuar desenvolvendo
+                minhas habilidades em programação, redes e desenvolvimento
+                de soluções digitais.
+            </p>
+        </section>
+
+        <!-- Projetos -->
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <article>
+                <h3>Meu Primeiro Portfólio em HTML5</h3>
+                <p>
+                    Desenvolvimento de uma página de currículo utilizando
+                    HTML5 e suas principais tags semânticas, como parte de
+                    uma atividade acadêmica.
+                </p>
+            </article>
+        </section>
+
+        <!-- Rodapé -->
+        <footer>
+            <p>
+                <small>
+                    &copy; 2026 - Kauenny Leão Castro
+                </small>
+            </p>
+        </footer>
+    </div>
+</body>
+
+</html>
