@@ -4,7 +4,9 @@ Bem-vindo ao meu portfólio! Aqui você encontrará informações sobre minha fo
 
 ## 📄 Currículo
 
-Meu currículo em HTML5 está disponível em [resume.html](resume.html)
+Meu currículo em HTML5 está disponível em:
+- 📁 **Repositório**: [github.com/kauennyleao/Curriculo](https://github.com/kauennyleao/Curriculo)
+- 🌐 **Visualizar Online**: [Currículo em HTML](https://htmlpreview.github.io/?https://github.com/kauennyleao/Curriculo/blob/main/resume.html)
 
 ## 👩‍💻 Sobre Mim
 
